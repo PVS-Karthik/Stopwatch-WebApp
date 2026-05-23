@@ -1,0 +1,117 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(to right,#0f172a,#1e293b);
+    color:white;
+}
+
+.container{
+    background:#111827;
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+    width:400px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.5);
+}
+
+h1{
+    margin-bottom:25px;
+    font-size:42px;
+}
+
+#display{
+    font-size:55px;
+    margin-bottom:30px;
+    font-weight:bold;
+    letter-spacing:3px;
+}
+
+.buttons{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:15px;
+    margin-bottom:30px;
+}
+
+button{
+    padding:12px 22px;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+    font-weight:bold;
+}
+
+#start{
+    background:#22c55e;
+    color:white;
+}
+
+#pause{
+    background:#eab308;
+    color:black;
+}
+
+#reset{
+    background:#ef4444;
+    color:white;
+}
+
+#lap{
+    background:#06b6d4;
+    color:black;
+}
+
+button:hover{
+    transform:scale(1.08);
+}
+
+.laps{
+    margin-top:20px;
+    text-align:left;
+}
+
+.laps h2{
+    margin-bottom:15px;
+    text-align:center;
+}
+
+#lapList{
+    list-style:none;
+    max-height:200px;
+    overflow-y:auto;
+}
+
+#lapList li{
+    background:#1e293b;
+    padding:10px;
+    margin-bottom:10px;
+    border-radius:6px;
+}
+
+@media(max-width:500px){
+
+    .container{
+        width:90%;
+        padding:25px;
+    }
+
+    #display{
+        font-size:40px;
+    }
+
+    button{
+        width:100%;
+    }
+}
